@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="GestionCommerciale.Api/GestionCommerciale.Api.csproj" />
+  <Project Path="GestionCommerciale.ConsoleApp/GestionCommerciale.ConsoleApp.csproj" />
+  <Project Path="GestionCommerciale.Core/GestionCommerciale.Core.csproj" />
+</Solution>
